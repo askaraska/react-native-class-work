@@ -1,23 +1,20 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+import { StyleSheet, View, Text, Button } from 'react-native';
+import { SafeAreaView } from 'react-native';
+import { MyNewComponent } from './src/components/MyNewComponent';
+import { MyOtherComponent } from './src/components/MyOtherComponent';
 
-function App() {
-  const isDarkMode = useColorScheme() === 'dark';
-
+const App = () => {
+  
   return (
-    <View style={styles.container}>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <NewAppScreen templateFileName="App.tsx" />
-    </View>
-  );
-}
+    <SafeAreaView style={styles.container}>
+      <MyOtherComponent></MyOtherComponent>
+      <Text>Welcome to Muslim Torch</Text>
+      <MyNewComponent></MyNewComponent>
+    </SafeAreaView>
+
+  ); 
+};
 
 const styles = StyleSheet.create({
   container: {
@@ -26,3 +23,8 @@ const styles = StyleSheet.create({
 });
 
 export default App;
+
+// ./ --> same level
+// component--> own component, react-native component, 3rd party library component
+// default root component is App.tsx
+// render
