@@ -8,9 +8,9 @@ const App = () => {
   
   return (
     <SafeAreaView style={styles.container}>
-      <MyOtherComponent></MyOtherComponent>
-      <Text>Welcome to Muslim Torch</Text>
-      <MyNewComponent></MyNewComponent>
+      {/* <MyOtherComponent /> */}
+      {/* <Text> Welcome to Muslim Torch </Text> */}
+      <MyNewComponent />
     </SafeAreaView>
 
   ); 
@@ -19,6 +19,8 @@ const App = () => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+    justifyContent: "center",
+    padding: 18,
   },
 });
 
